@@ -25,6 +25,18 @@ The experience distinguishes research findings, clinical guidance, and modeled d
 
 ---
 
+### [TWE Compass](https://github.com/Jadamylan/TWE_Compass)
+**Less explaining. More building.**
+
+An adaptive learning companion for workshop attendees. They enter the site they're on and what they want to do, and Compass identifies the platform and gives one step at a time, checking each instruction against the current page before highlighting anything. It also refuses to let anyone paste a secret where it doesn't belong.
+
+Built for my workshop series, The Workshop Edit, where attendees get stuck on the dashboard rather than the idea.
+
+**Built with:** Node.js, Vercel  
+**Recognition:** Built at Claude Community Build Day, December 5, 2026.
+
+---
+
 ### [Jada Data Stack](https://github.com/Jadamylan/jada-data-helper)
 **My interactive toolkit for the tools I use to build, analyze, automate, and ship.**
 
@@ -89,7 +101,11 @@ A refreshed statistical case study using anonymized youth gymnastics competition
 ### [What Makes a Good Wine?](https://github.com/Jadamylan/wine-quality-analysis)
 An interactive rebuild of a 2022 graduate statistics project exploring the chemical properties associated with Portuguese Vinho Verde quality — plus a 2026 look at how I would approach the same question with a more mature analytical stack.
 
-**Live analysis:** https://jadamylan.github.io/wine-quality-analysis/
+**Live analysis:** https://jadamylan.github.io/wine-quality-analysis/  
+**Original 2022 materials:** [STAT632 project](https://github.com/Jadamylan/STAT632-Final-Project-details), done with Chandnee Das
+
+### [Securing the Prado with Graph Theory](https://github.com/Jadamylan/The-Prado)
+An earlier coursework project that models the Prado Museum as a graph to ask how many guards it takes to cover it. I keep it public because it shows where I started: turning a real-world system into a model.
 
 ---
 
@@ -113,7 +129,24 @@ to:
 
 ## Also building
 
+**The Workshop Edit** — a series of hands-on AI building workshops. TWE Compass came out of running them.
+
+**Scentiendo** — a fragrance layering app (in progress).
+
+**Creative experiments** — my [2026 GWY Fellowship AI Film Challenge](https://github.com/Jadamylan/GWY-Fellowship) submission.
+
 **Jasiri Coder** — a math and coding tutoring business I co-founded. I’m building the product layer around it, including student skill diagnostics, tutor workflows, and tools that help us scale beyond one-on-one tutoring without losing the human handoff.
+
+---
+
+## Forks and learning
+
+Repos I forked to learn from, build on, or keep as reference:
+
+- [MotherDuck x FastMCP workshop](https://github.com/Jadamylan/motherduck-fastmcp-workshop): building a hosted MCP server over SF 311 data (MotherDuck Data Outpost, Nov 2026)
+- [Monorepo context graph + Dagger](https://github.com/Jadamylan/jfrog-neo4j-swampup-2026): Neo4j dependency graphs and content-hash caching (JFrog swampUP 2026)
+- [hairline](https://github.com/Jadamylan/hairline): isometric line-figure components for React
+- [Data Team Handbook](https://github.com/Jadamylan/data-team-handbook): curated reading list for data teams
 
 ---
 
